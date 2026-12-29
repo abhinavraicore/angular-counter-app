@@ -1,0 +1,49 @@
+.counter-app {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+}
+h1{ 
+    margin: 0;
+    text-align: center;
+}
+
+.count{
+    font-size: 48px;
+    text-align: center;
+    margin: 20px 0;
+}
+.btns{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+button{
+    padding: 10px 28px;
+    background: red;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.reset{
+    background-color: #e2e8f0;
+}
+.reset:hover{
+    background-color: #1e293b;
+}
+.add{
+    background-color: #22c55e;
+}
+.add:hover{
+    background-color: #16a34a;
+}
+.min{
+    background-color: #f43f5e;
+}
+.min:hover{
+    background-color: #e11d48;
+}
